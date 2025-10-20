@@ -1,0 +1,15 @@
+{
+  "name": "random-joke-generator",
+  "version": "1.0.0",
+  "description": "Simple random joke generator using an external API (with a small proxy).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["jokes","express","api","example"],
+  "author": "boweazy",
+  "license": "MIT",
+  "dependencies": { "express": "^4.18.2" },
+  "engines": { "node": ">=18" }
+}
